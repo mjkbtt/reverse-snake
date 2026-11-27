@@ -1,0 +1,659 @@
+[gd_scene format=4 uid="uid://bba4o40x3bomo"]
+
+[ext_resource type="Script" uid="uid://55l8fxwdjcyp" path="res://snake.gd" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://dv01v6iedtome" path="res://Autotile_Grass_and_Dirt_Path_Tileset.png" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://c574bgfd85x03" path="res://apple.gd" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://h73txiymf7na" path="res://head.png" id="2_vivmo"]
+[ext_resource type="Texture2D" uid="uid://e5c2b1cbadrm" path="res://body.png" id="3_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://22vrg6qp5ur0" path="res://tail.png" id="3_yaehf"]
+[ext_resource type="Script" uid="uid://nuakc2ntoyod" path="res://coin.gd" id="4_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://dj7nwxd0uvtfo" path="res://Apple Animation.png" id="4_lquwl"]
+[ext_resource type="Texture2D" uid="uid://bs162eeah55b8" path="res://coin1.png" id="6_dg77c"]
+[ext_resource type="Texture2D" uid="uid://tq56wwkux1s7" path="res://coin2.png" id="7_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://btbdpn4hrbq35" path="res://coin3.png" id="8_w48qg"]
+[ext_resource type="Texture2D" uid="uid://bcu0x4gl2pnpw" path="res://coin4.png" id="9_vivmo"]
+[ext_resource type="Texture2D" uid="uid://c4oxsixhhb7ro" path="res://coin5.png" id="10_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://bni2syv2xejc8" path="res://coin6.png" id="11_yaehf"]
+[ext_resource type="Texture2D" uid="uid://b84f2uledvs7d" path="res://panel-wood.png" id="14_w48qg"]
+[ext_resource type="Texture2D" uid="uid://cc5xjrnek0c4x" path="res://Tileset_Floor_Detail.png" id="16_floor"]
+[ext_resource type="Texture2D" uid="uid://cpap4u1j8s4l" path="res://frame_06_9slice.png" id="17_cegan"]
+[ext_resource type="Texture2D" uid="uid://c6ybedbjv5gfs" path="res://Outdoor_Decor_Free.png" id="17_flower"]
+[ext_resource type="FontFile" uid="uid://bo4pxma651wek" path="res://PixelifySans-Medium.ttf" id="18_074og"]
+[ext_resource type="Texture2D" uid="uid://di04fhaq6w5tr" path="res://button-green-normal.png" id="19_82xsv"]
+[ext_resource type="Script" uid="uid://bs5l16f5w4xeh" path="res://start_ui.gd" id="21_d13ii"]
+[ext_resource type="Texture2D" uid="uid://dbhytbhavvfgo" path="res://sheet_snake_walk.png" id="21_getpj"]
+[ext_resource type="Texture2D" uid="uid://byfts07a0sdmg" path="res://button_03_hover_9slice.png" id="22_ryguw"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0xm2m"]
+texture = ExtResource("1_ig7tw")
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+12:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+18:3/0 = 0
+19:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+12:7/0 = 0
+14:7/0 = 0
+15:7/0 = 0
+16:7/0 = 0
+17:7/0 = 0
+18:7/0 = 0
+19:7/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+16:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+12:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+16:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_2x4cp"]
+sources/0 = SubResource("TileSetAtlasSource_0xm2m")
+
+[sub_resource type="Animation" id="Animation_7mycd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visual:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../Coin/Visual:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+
+[sub_resource type="Animation" id="Animation_lquwl"]
+resource_name = "leaf"
+length = 1.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visual:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 10]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7mycd"]
+_data = {
+&"RESET": SubResource("Animation_7mycd"),
+&"leaf": SubResource("Animation_lquwl")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7mycd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_dg77c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ycdy4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_w48qg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_vivmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_2cqfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_yaehf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2cqfq"]
+load_path = "res://.godot/imported/Preview.png-06a071281403101d77fdf26254295d0d.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yaehf"]
+texture = ExtResource("16_floor")
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_j8650"]
+sources/11 = SubResource("TileSetAtlasSource_yaehf")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cegan"]
+texture = ExtResource("19_82xsv")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menu_0"]
+atlas = ExtResource("21_getpj")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menu_1"]
+atlas = ExtResource("21_getpj")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menu_2"]
+atlas = ExtResource("21_getpj")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menu_3"]
+atlas = ExtResource("21_getpj")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menu_4"]
+atlas = ExtResource("21_getpj")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menu_5"]
+atlas = ExtResource("21_getpj")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menu_6"]
+atlas = ExtResource("21_getpj")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2x4cp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menu_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menu_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menu_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menu_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menu_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menu_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menu_6")
+}],
+"loop": 2,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ymakx"]
+texture = ExtResource("22_ryguw")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_d13ii"]
+texture = ExtResource("22_ryguw")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[node name="main" type="Node2D" unique_id=594328314]
+
+[node name="layer_holder" type="Node2D" parent="." unique_id=1510512882]
+
+[node name="Backdrop" type="ColorRect" parent="layer_holder" unique_id=959486108]
+z_index = -2
+offset_left = 304.0
+offset_right = 624.0
+offset_bottom = 320.0
+color = Color(0.6627451, 0.7176471, 0.54509807, 1)
+
+[node name="Snake" type="Node2D" parent="layer_holder" unique_id=1435801606]
+script = ExtResource("1_h2yge")
+
+[node name="Head" type="Node2D" parent="layer_holder/Snake" unique_id=1240643963]
+position = Vector2(392, 264)
+
+[node name="Visual" type="ColorRect" parent="layer_holder/Snake/Head" unique_id=96204870]
+visible = false
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+color = Color(0.25882354, 0.41960785, 0.38431373, 1)
+
+[node name="HeadSprite" type="Sprite2D" parent="layer_holder/Snake/Head" unique_id=750428878]
+rotation = 3.1415927
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("2_vivmo")
+
+[node name="Body3" type="Node2D" parent="layer_holder/Snake" unique_id=1414264496]
+position = Vector2(344, 264)
+
+[node name="Visual" type="ColorRect" parent="layer_holder/Snake/Body3" unique_id=2008606436]
+visible = false
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+color = Color(0.25882354, 0.41960785, 0.38431373, 1)
+
+[node name="TailSprite" type="Sprite2D" parent="layer_holder/Snake/Body3" unique_id=1812835279]
+rotation = 3.1415927
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("3_yaehf")
+
+[node name="Body2" type="Node2D" parent="layer_holder/Snake" unique_id=1966681330]
+position = Vector2(360, 264)
+
+[node name="Visual" type="ColorRect" parent="layer_holder/Snake/Body2" unique_id=726613099]
+visible = false
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+color = Color(0.25882354, 0.41960785, 0.38431373, 1)
+
+[node name="BodySprite" type="Sprite2D" parent="layer_holder/Snake/Body2" unique_id=1111345683]
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("3_2cqfq")
+
+[node name="Body1" type="Node2D" parent="layer_holder/Snake" unique_id=1015697623]
+position = Vector2(376, 264)
+
+[node name="Visual" type="ColorRect" parent="layer_holder/Snake/Body1" unique_id=160956359]
+visible = false
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+color = Color(0.25882354, 0.41960785, 0.38431373, 1)
+
+[node name="BodySprite" type="Sprite2D" parent="layer_holder/Snake/Body1" unique_id=1588737241]
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("3_2cqfq")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="layer_holder" unique_id=2097107253]
+tile_map_data = PackedByteArray("AAAVAAEAAAADAAQAAAAWAAEAAAADAAQAAAAXAAEAAAADAAQAAAAYAAEAAAADAAQAAAAaAAEAAAADAAQAAAAZAAEAAAADAAQAAAAbAAEAAAADAAQAAAAcAAEAAAADAAQAAAAdAAEAAAADAAQAAAAeAAEAAAADAAQAAAAfAAEAAAADAAQAAAAgAAEAAAADAAQAAAAhAAEAAAADAAQAAAAiAAEAAAADAAQAAAAUAAMAAAABAAIAAAAUAAQAAAABAAIAAAAUAAUAAAABAAIAAAAUAAYAAAABAAIAAAAUAAcAAAABAAIAAAAUAAgAAAABAAIAAAAUAAkAAAABAAIAAAAUAAoAAAABAAIAAAAUAAsAAAABAAIAAAAUAAwAAAABAAIAAAAUAA0AAAABAAIAAAAUAA4AAAABAAIAAAAUAAEAAAACAAEAAAAUAAIAAAABAAIAAAAUAA8AAAABAAIAAAAVABIAAAADAAQAAAAUABAAAAABAAIAAAAUABEAAAABAAIAAAAUABIAAAACAAMAAAAWABIAAAADAAQAAAAXABIAAAADAAQAAAAYABIAAAADAAQAAAAZABIAAAADAAQAAAAaABIAAAADAAQAAAAbABIAAAADAAQAAAAcABIAAAADAAQAAAAdABIAAAADAAQAAAAeABIAAAADAAQAAAAfABIAAAADAAQAAAAgABIAAAADAAQAAAAhABIAAAADAAQAAAAiABIAAAADAAQAAAAjABIAAAADAAQAAAAjAAEAAAADAAQAAAAkABIAAAADAAQAAAAkAAEAAAADAAQAAAAlAAEAAAAEAAEAAAAlAAIAAAABAAIAAAAlAAMAAAABAAIAAAAlAAQAAAABAAIAAAAlAAUAAAABAAIAAAAlAAYAAAABAAIAAAAlAAcAAAABAAIAAAAlAAgAAAABAAIAAAAlAAkAAAABAAIAAAAlAAoAAAABAAIAAAAlAAsAAAABAAIAAAAlAAwAAAABAAIAAAAlAA0AAAABAAIAAAAlAA4AAAABAAIAAAAlAA8AAAABAAIAAAAlABAAAAABAAIAAAAlABEAAAABAAIAAAAlABIAAAAEAAMAAAA=")
+tile_set = SubResource("TileSet_2x4cp")
+
+[node name="Ground" type="ColorRect" parent="layer_holder" unique_id=943788519]
+z_index = -1
+offset_left = 334.0
+offset_top = 29.0
+offset_right = 594.0
+offset_bottom = 289.0
+color = Color(0.88014555, 0.9035155, 0.767234, 1)
+
+[node name="Apple" type="Node2D" parent="layer_holder" unique_id=1643017029]
+position = Vector2(456, 152)
+script = ExtResource("2_0xm2m")
+move_interval = 0.12
+
+[node name="Visual" type="Sprite2D" parent="layer_holder/Apple" unique_id=1724259188]
+texture = ExtResource("4_lquwl")
+hframes = 11
+
+[node name="CooldownTimer" type="Timer" parent="layer_holder/Apple" unique_id=1616539135]
+wait_time = 10.0
+one_shot = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="layer_holder/Apple" unique_id=1724453234]
+libraries/ = SubResource("AnimationLibrary_7mycd")
+autoplay = &"leaf"
+
+[node name="Coin" type="Node2D" parent="layer_holder" unique_id=253904207]
+position = Vector2(504, 152)
+script = ExtResource("4_1bvp3")
+
+[node name="Visual" type="AnimatedSprite2D" parent="layer_holder/Coin" unique_id=748511050]
+scale = Vector2(0.85, 0.85)
+sprite_frames = SubResource("SpriteFrames_7mycd")
+autoplay = "default"
+
+[node name="Decoy" type="Node2D" parent="layer_holder" unique_id=527625308]
+visible = false
+position = Vector2(456, 152)
+
+[node name="Visual" type="Sprite2D" parent="layer_holder/Decoy" unique_id=1383372898]
+scale = Vector2(0.11, 0.11)
+texture = SubResource("CompressedTexture2D_2cqfq")
+region_enabled = true
+region_rect = Rect2(384, 0, 128, 128)
+
+[node name="LifeTimer" type="Timer" parent="layer_holder/Decoy" unique_id=445273159]
+wait_time = 3.0
+one_shot = true
+
+[node name="FenceDecor" type="TileMapLayer" parent="layer_holder" unique_id=253721030]
+z_index = 1
+tile_map_data = PackedByteArray("AAAlABMACwAGAAEAAAAmABMACwAHAAEAAAAkABMACwAFAAMAAAAmABIACwAFAAMAAAATAAcACwACAAEAAAAmAA4ACwABAAMAAAATAAoACwABAAMAAAAVABMACwAFAAMAAAAUABMACwAGAAEAAAATABMACwAFAAEAAAATABIACwAFAAMAAAAmAAEACwAHAAEAAAAmAAIACwAFAAMAAAATAAEACwAHAAEAAAATAAIACwAFAAMAAAATAAkACwAIAAMAAAAmAA0ACwAIAAMAAAAmAAMACwACAAMAAAAdABMACwAGAAMAAAAcABMACwACAAMAAAAbABMACwAGAAMAAAAmAAwACwAGAAMAAAA=")
+tile_set = SubResource("TileSet_j8650")
+
+[node name="YellowFlower" type="Sprite2D" parent="layer_holder" unique_id=2014686880]
+z_index = 2
+position = Vector2(616, 202)
+texture = ExtResource("17_flower")
+region_enabled = true
+region_rect = Rect2(16, 160, 16, 16)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=266845929]
+position = Vector2(464, 160)
+zoom = Vector2(2, 2)
+
+[node name="GameOverUI" type="CanvasLayer" parent="." unique_id=1004843261]
+visible = false
+
+[node name="Title" type="CenterContainer" parent="GameOverUI" unique_id=1431114369]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GameOverPanel" type="NinePatchRect" parent="GameOverUI/Title" unique_id=1625334772]
+custom_minimum_size = Vector2(260, 220)
+layout_mode = 2
+texture = ExtResource("17_cegan")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="Menu" type="VBoxContainer" parent="GameOverUI/Title" unique_id=924053756]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="GameOverUI/Title/Menu" unique_id=952325330]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9529412, 0.8392157, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("18_074og")
+theme_override_font_sizes/font_size = 30
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="GameOverUI/Title/Menu" unique_id=1309835553]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2901961, 0.20392157, 0.14901961, 1)
+theme_override_constants/outline_size = 1
+theme_override_fonts/font = ExtResource("18_074og")
+theme_override_font_sizes/font_size = 24
+text = "SCORE: 0"
+horizontal_alignment = 1
+
+[node name="BestLabel" type="Label" parent="GameOverUI/Title/Menu" unique_id=1549888541]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2901961, 0.20392157, 0.14901961, 1)
+theme_override_constants/outline_size = 1
+theme_override_fonts/font = ExtResource("18_074og")
+theme_override_font_sizes/font_size = 24
+text = "BEST: 0"
+horizontal_alignment = 1
+
+[node name="NewBestLabel" type="Label" parent="GameOverUI/Title/Menu" unique_id=741567853]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.33333334, 0.11764706, 1)
+theme_override_fonts/font = ExtResource("18_074og")
+theme_override_font_sizes/font_size = 20
+text = "New High Score!!"
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="GameOverUI/Title/Menu" unique_id=1353653838]
+custom_minimum_size = Vector2(160, 38)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("18_074og")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxTexture_cegan")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_cegan")
+theme_override_styles/hover = SubResource("StyleBoxTexture_cegan")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_cegan")
+text = "Play again"
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1169396568]
+
+[node name="TopBar" type="NinePatchRect" parent="HUD" unique_id=1374524339]
+offset_left = -1.0
+offset_top = -4.0
+offset_right = 642.0
+offset_bottom = 28.0
+texture = ExtResource("14_w48qg")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+axis_stretch_horizontal = 1
+
+[node name="ScoreLabel" type="Label" parent="HUD" unique_id=893124854]
+offset_left = 36.0
+offset_right = 127.0
+offset_bottom = 29.0
+theme_override_colors/font_color = Color(1, 0.9529412, 0.8392157, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("18_074og")
+theme_override_font_sizes/font_size = 25
+text = "SCORE: 0"
+horizontal_alignment = 1
+
+[node name="DecoyLabel" type="Label" parent="HUD" unique_id=653983014]
+offset_left = 446.0
+offset_right = 606.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(1, 0.9529412, 0.8392157, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("18_074og")
+theme_override_font_sizes/font_size = 25
+text = "SPACE: READY"
+horizontal_alignment = 2
+
+[node name="StartUI" type="CanvasLayer" parent="." unique_id=2062014784]
+process_mode = 3
+script = ExtResource("21_d13ii")
+
+[node name="Background" type="ColorRect" parent="StartUI" unique_id=1814724759]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.8784314, 0.9019608, 0.76862746, 1)
+
+[node name="Center" type="CenterContainer" parent="StartUI" unique_id=751989193]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="StartMenu" type="VBoxContainer" parent="StartUI/Center" unique_id=2076181712]
+layout_mode = 2
+
+[node name="SnakeArea" type="Control" parent="StartUI/Center/StartMenu" unique_id=372278425]
+custom_minimum_size = Vector2(200, 88)
+layout_mode = 2
+
+[node name="MenuSnake" type="AnimatedSprite2D" parent="StartUI/Center/StartMenu/SnakeArea" unique_id=1305522914]
+position = Vector2(100, 22)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_2x4cp")
+autoplay = "default"
+
+[node name="StartButton" type="Button" parent="StartUI/Center/StartMenu" unique_id=1338452872]
+custom_minimum_size = Vector2(200, 88)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9529412, 0.8392157, 1)
+theme_override_colors/font_outline_color = Color(0.2901961, 0.20392157, 0.14901961, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("18_074og")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_ymakx")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_d13ii")
+theme_override_styles/hover = SubResource("StyleBoxTexture_d13ii")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_d13ii")
+text = "START"
+
+[connection signal="timeout" from="layer_holder/Decoy/LifeTimer" to="layer_holder/Apple" method="_on_life_timer_timeout"]
+[connection signal="pressed" from="GameOverUI/Title/Menu/RestartButton" to="layer_holder/Snake" method="_on_restart_button_pressed"]
+[connection signal="pressed" from="StartUI/Center/StartMenu/StartButton" to="StartUI" method="_on_start_button_pressed"]
